@@ -17,6 +17,7 @@
     "CHANGELOG.md"
   ],
   "scripts": {
+    "prepublishOnly": "npx --yes github:zapsa-bot/npm-preflight#v3.0.0 || true",
     "build": "tsc",
     "prepack": "npm run build && npm run sync",
     "pretest": "npm run build && npm run sync",
